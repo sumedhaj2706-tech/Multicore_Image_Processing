@@ -1,0 +1,8 @@
+Method,Workers,Predicted_Time
+Serial,1,0.012014299781399862
+Multithreading,2,0.014755416518384922
+Multithreading,4,0.014296697673868042
+Multithreading,8,0.011815117215408549
+Multiprocessing,2,1.90476450172689
+Multiprocessing,4,2.125894764825255
+Multiprocessing,8,2.343532309875503
